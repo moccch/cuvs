@@ -220,6 +220,19 @@ ConfigureTest(
 )
 
 ConfigureTest(
+  NAME NEIGHBORS_MULTI_VECTOR_TEST
+  PATH neighbors/multi/ivf_rabitq_anchor_scores.cu
+       neighbors/multi/ivf_rabitq_build.cu
+       neighbors/multi/ivf_rabitq_candidates.cu
+       neighbors/multi/ivf_rabitq_code_scores.cu
+       neighbors/multi/ivf_rabitq_probe_select.cu
+       neighbors/multi/ivf_rabitq_search.cu
+       neighbors/multi/refine.cu
+  GPUS 1
+  PERCENT 100
+)
+
+ConfigureTest(
   NAME NEIGHBORS_ANN_SCANN_TEST
   PATH neighbors/ann_scann/test_float_int64_t.cu
   GPUS 1

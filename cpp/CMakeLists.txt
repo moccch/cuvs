@@ -1546,6 +1546,13 @@ if(NOT BUILD_CPU_ONLY)
     src/neighbors/ivf_sq/ivf_sq_search_uint8_t_int64_t.cu
     src/neighbors/ivf_sq/ivf_sq_serialize_uint8_t.cu
     src/neighbors/knn_merge_parts.cu
+    src/neighbors/multi/ivf_rabitq/ivf_rabitq_band_scores.cpp
+    src/neighbors/multi/ivf_rabitq/ivf_rabitq_build.cu
+    src/neighbors/multi/ivf_rabitq/ivf_rabitq_search.cu
+    src/neighbors/multi/ivf_rabitq/ivf_rabitq_serialize.cu
+    src/neighbors/multi/ivf_rabitq_index.cpp
+    src/neighbors/multi/refine.cu
+    src/neighbors/multi/refine_host.cpp
     src/neighbors/nn_descent.cu
     ${nn_descent_inst_files}
     src/neighbors/nn_descent_gnnd_inst.cu
